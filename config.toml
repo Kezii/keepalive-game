@@ -1,0 +1,11 @@
+[server]
+host = "127.0.0.1"
+port_start = 10000
+num_ports = 1000
+
+[influxdb]
+url = "http://localhost:8086"
+database = "keepalive"
+username = ""
+password = ""
+measurement = "connections"
